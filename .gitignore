@@ -1,0 +1,15 @@
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependensi
+node_modules/
+
+# Artefak / log
+*.log
+*.zip

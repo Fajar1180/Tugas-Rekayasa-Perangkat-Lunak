@@ -1,73 +1,92 @@
-# TUGAS-UTS-UAS – Rekayasa Sistem Informasi (Kelas A1)
-## Proyek: TukangDekat (Platform Pemesanan Jasa Lokal – Bojongloa Kaler)
+# Tugas Rekayasa Perangkat Lunak – Kelompok 2
 
-Repository ini berisi dokumen dan (nantinya) source code proyek tugas besar mata kuliah **Rekayasa Sistem Informasi**.
-Milestone dibagi menjadi:
-- **UTS:** Analisis & Desain (SRS, UML, Arsitektur, Kontrak API)
-- **UAS:** Implementasi & Integrasi (Laravel API, Flutter, Docker, Hosting, Integrasi QRIS + n8n)
+**Proyek: TukangDekat** — Platform Pemesanan Jasa Lokal untuk Kecamatan Bojongloa Kaler.
 
----
+Repositori ini memuat **dokumen tugas kelompok** mata kuliah Rekayasa Perangkat Lunak.
+Isinya mencakup analisis, desain, dan kontrak sistem untuk proyek *TukangDekat*,
+sebuah aplikasi mobile + REST API untuk menghubungkan warga dengan tukang/teknisi lokal.
 
-## Struktur Folder
-- `docs/srs/` : Dokumen SRS + Business Process + UML + Arsitektur
-- `docs/api/` : Dokumentasi kontrak REST API
-- `docs/notulen/` : Notulen setiap pertemuan/diskusi
-- `docs/dokumentasi-lapangan/` : Dokumentasi survey/wawancara lapangan
+> Repo ini bersifat dokumen. Source code implementasi ditambahkan pada tahap UAS.
 
 ---
 
-## Dokumen UTS (Analisis & Desain)
+## Anggota Kelompok
 
-### 1) SRS (Software Requirements Specification)
-- `docs/srs/SRS_TukangDekat_v1.1.md`
-
-### 2) Business Process
-- `docs/srs/BUSINESS_PROCESS_TukangDekat_v1.0.md`
-
-### 3) UML Lanjut
-- Class Diagram (spec untuk digambar di StarUML/draw.io):
-  - `docs/srs/CLASS_DIAGRAM_SPEC_TukangDekat_v1.0.md`
-- Sequence Diagram:
-  - `docs/srs/SEQUENCE_DIAGRAMS_TukangDekat_v1.0.md`
-
-### 4) Arsitektur Sistem
-- Component Diagram:
-  - `docs/srs/COMPONENT_DIAGRAM_TukangDekat_v1.0.md`
-- Deployment Diagram (Docker topology):
-  - `docs/srs/DEPLOYMENT_DIAGRAM_TukangDekat_v1.0.md`
-
-### 5) Kontrak API (API Documentation)
-- `docs/api/API_DOCUMENTATION_TukangDekat_v1.0.md`
-
-### 6) Versioning / Catatan Perubahan
-- `docs/srs/CHANGELOG.md`
+| No | Nama | NIM |
+|----|------|-----|
+| 1 | Muhammad Fajar Nurjaman | 20241320059 |
+| 2 | Nabilah Asana Alecia | 20241320076 |
+| 3 | Nabil Ramadhan | 20241320068 |
+| 4 | Aldy Ramadany | 20241320050 |
+| 5 | R. Elsa Balqis Khoerunnisa S | 20241320062 |
+| 6 | Tetep Safarudin | 20241320065 |
+| 7 | Fatin Asyifa Nurrizky JenPutri | 20241320073 |
+| 8 | Fazna Laisal Ramadhan | 20241320081 |
 
 ---
 
-## Catatan Implementasi (untuk UAS)
-Target implementasi UAS:
-- Backend **Laravel (API-only)**
-- Mobile **Flutter** (consume API)
-- Backend environment dibungkus **Docker + Docker Compose** (Laravel + Web Server + Database)
-- Integrasi pembayaran **QRIS** + webhook callback
-- Integrasi notifikasi via **n8n** (WhatsApp + Email)
-- Hosting backend (VPS/Cloud)
+## Milestone
+
+- **UTS — Analisis & Desain:** SRS, Business Process, UML (Class/Sequence),
+  Arsitektur (Component/Deployment), dan Kontrak API. *(disediakan di repo ini)*
+- **UAS — Implementasi & Integrasi:** Backend Laravel (API-only), Flutter,
+  Docker + Docker Compose, integrasi pembayaran QRIS, notifikasi n8n, dan hosting.
 
 ---
 
-## Kontribusi / Git Workflow
-Sesuai ketentuan tugas, penggunaan Git diutamakan melalui command:
-- `clone`, `pull`, `commit`, `push`, `merge`, dll.
-Bukan upload manual file lewat website GitHub.
+## Daftar Dokumen (Table of Contents)
+
+| Dokumen | Path | Isi |
+|---------|------|-----|
+| SRS | [`docs/srs/SRS_TukangDekat_v1.1.md`](docs/srs/SRS_TukangDekat_v1.1.md) | Spesifikasi kebutuhan perangkat lunak versi 1.1 |
+| Business Process | [`docs/srs/BUSINESS_PROCESS_TukangDekat_v1.0.md`](docs/srs/BUSINESS_PROCESS_TukangDekat_v1.0.md) | Alur kerja utama per aktor (Customer, Provider, Admin, Bendahara) |
+| Class Diagram | [`docs/srs/CLASS_DIAGRAM_SPEC_TukangDekat_v1.0.md`](docs/srs/CLASS_DIAGRAM_SPEC_TukangDekat_v1.0.md) | Spesifikasi kelas & atribut untuk digambar di StarUML/draw.io |
+| Sequence Diagrams | [`docs/srs/SEQUENCE_DIAGRAMS_TukangDekat_v1.0.md`](docs/srs/SEQUENCE_DIAGRAMS_TukangDekat_v1.0.md) | Diagram sekuens proses utama (langkah + Mermaid) |
+| Component Diagram | [`docs/srs/COMPONENT_DIAGRAM_TukangDekat_v1.0.md`](docs/srs/COMPONENT_DIAGRAM_TukangDekat_v1.0.md) | Komponen utama sistem dan keterkaitannya |
+| Deployment Diagram | [`docs/srs/DEPLOYMENT_DIAGRAM_TukangDekat_v1.0.md`](docs/srs/DEPLOYMENT_DIAGRAM_TukangDekat_v1.0.md) | Topologi deployment Docker di server/VPS + layanan eksternal |
+| Gambar Class Diagram | [`docs/srs/docs_diagrams_class-diagram-tukangdekat_Version2.drawio.png`](docs/srs/docs_diagrams_class-diagram-tukangdekat_Version2.drawio.png) | Visual class diagram versi 2 |
+| Kontrak API | [`docs/api/API_DOCUMENTATION_TukangDekat_v1.0.md`](docs/api/API_DOCUMENTATION_TukangDekat_v1.0.md) | Kontrak REST API (endpoint, format, base URL) |
+| Template Notulen | [`docs/notulen/TEMPLATE_NOTULEN.md`](docs/notulen/TEMPLATE_NOTULEN.md) | Template notulen rapat/diskusi |
+| Template Survey Lapangan | [`docs/dokumentasi-lapangan/TEMPLATE_SURVEY.md`](docs/dokumentasi-lapangan/TEMPLATE_SURVEY.md) | Template dokumentasi observasi/wawancara |
+| Changelog | [`docs/srs/CHANGELOG.md`](docs/srs/CHANGELOG.md) | Riwayat versi & perubahan dokumen |
 
 ---
 
-## Nama Anggota
-1. Muhammad Fajar Nurjaman (20241320059)
-2. ⁠Nabilah Asana Alecia (20241320076)
-3. Nabil Ramadhan (20241320068)
-4. Aldy Ramadany (20241320050)
-5. ⁠R.Elsa Balqis khoerunnisa S (20241320062)
-6. Tetep Safarudin (20241320065)
-7. Fatin Asyifa Nurrizky JenPutri (20241320073)
-8. ⁠Fazna Laisal Ramadhan (20241320081)
+## Cara Membaca
+
+1. Mulai dari **SRS** untuk memahami cakupan dan kebutuhan sistem.
+2. Ikuti alur dengan **Business Process** lalu desain UML (Class → Sequence).
+3. Pahami arsitektur lewat **Component** dan **Deployment** diagram.
+4. Gunakan **Kontrak API** sebagai acuan untuk implementasi UAS.
+5. **Changelog** mencatat versi dan perubahan antar dokumen.
+
+---
+
+## Alur Kontribusi (Git)
+
+Menurut ketentuan tugas, alur kerja Git dilakukan lewat perintah baris,
+bukan upload file manual melalui situs GitHub:
+
+```bash
+git pull
+git add -A
+git commit -m "pesan"
+git push
+```
+
+---
+
+## Catatan Implementasi (UAS)
+
+- Backend: **Laravel (API-only)**
+- Mobile: **Flutter**
+- Lingkungan backend: **Docker + Docker Compose**
+- Pembayaran: **QRIS** (integrasi + webhook callback)
+- Notifikasi: **n8n** (WhatsApp + Email)
+- Hosting: VPS/Cloud
+
+---
+
+<div align="center">
+  Repo: <a href="https://github.com/Fajar1180/Tugas-Rekayasa-Perangkat-Lunak">Fajar1180/Tugas-Rekayasa-Perangkat-Lunak</a>
+</div>
