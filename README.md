@@ -6,7 +6,8 @@ Repositori ini memuat **dokumen tugas kelompok** mata kuliah Rekayasa Perangkat 
 Isinya mencakup analisis, desain, dan kontrak sistem untuk proyek *TukangDekat*,
 sebuah aplikasi mobile + REST API untuk menghubungkan warga dengan tukang/teknisi lokal.
 
-> Repo ini bersifat dokumen. Source code implementasi ditambahkan pada tahap UAS.
+> Repo ini bersifat dokumen. Implementasi aplikasinya ada di
+> [Fajar1180/Project-Aplikasi-Tukang-Dekat.io](https://github.com/Fajar1180/Project-Aplikasi-Tukang-Dekat.io).
 
 ---
 
@@ -84,6 +85,29 @@ git push
 - Pembayaran: **QRIS** (integrasi + webhook callback)
 - Notifikasi: **n8n** (WhatsApp + Email)
 - Hosting: VPS/Cloud
+
+---
+
+## 🚀 Live Demo — Aplikasi TukangDekat
+
+Implementasi aplikasi (backend Laravel + frontend) tersedia di repositori
+[Fajar1180/Project-Aplikasi-Tukang-Dekat.io](https://github.com/Fajar1180/Project-Aplikasi-Tukang-Dekat.io).
+Panduan lengkap cara menjalankan (clone, `composer install`, `.env`, `php artisan migrate --seed`,
+`php artisan serve`) ada di section **"🚀 Cara Menjalankan (Live Demo)"** pada README repo tersebut.
+
+---
+
+## 📸 Tampilan Aplikasi
+
+Screenshot aplikasi TukangDekat (diambil dari repositori implementasi):
+
+| Beranda | Halaman Login | Dashboard Admin |
+|---------|---------------|-----------------|
+| ![Beranda](https://raw.githubusercontent.com/Fajar1180/Project-Aplikasi-Tukang-Dekat.io/main/docs/img/01-home.png) | ![Login](https://raw.githubusercontent.com/Fajar1180/Project-Aplikasi-Tukang-Dekat.io/main/docs/img/02-login.png) | ![Dashboard Admin](https://raw.githubusercontent.com/Fajar1180/Project-Aplikasi-Tukang-Dekat.io/main/docs/img/03-admin-dashboard.png) |
+
+| Kategori Layanan | Manajemen Order |
+|------------------|-----------------|
+| ![Kategori Layanan](https://raw.githubusercontent.com/Fajar1180/Project-Aplikasi-Tukang-Dekat.io/main/docs/img/04-admin-categories.png) | ![Manajemen Order](https://raw.githubusercontent.com/Fajar1180/Project-Aplikasi-Tukang-Dekat.io/main/docs/img/05-admin-orders.png) |
 
 ---
 
